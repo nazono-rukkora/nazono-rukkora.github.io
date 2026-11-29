@@ -7,7 +7,7 @@
 
     anchor.setAttribute('href', hrefValue);
     anchor.setAttribute('class', 'twitter-hashtag-button');
-    anchor.innerText = 'Tweet #あなたのいいところ';
+    anchor.innerText = 'Tweet #七色田虹葉';
 
     tweetDivision.appendChild(anchor);
 
