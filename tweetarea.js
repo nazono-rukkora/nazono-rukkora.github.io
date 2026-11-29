@@ -2,12 +2,11 @@
     const anchor = document.createElement('a');
     const hrefValue =
       'https://x.com/intent/tweet?button_hashtag=' +
-      encodeURIComponent('あなたのいいところ') +
+      encodeURIComponent('七色田虹葉') +
       '&ref_src=twsrc%5Etfw';
 
     anchor.setAttribute('href', hrefValue);
     anchor.setAttribute('class', 'twitter-hashtag-button');
-    anchor.setAttribute('data-text', result);
     anchor.innerText = 'Tweet #あなたのいいところ';
 
     tweetDivision.appendChild(anchor);
