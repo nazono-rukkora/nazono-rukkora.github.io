@@ -1,4 +1,8 @@
- tweetDivision.innerText = '';
+'use strict';
+const tweetDivision = document.getElementById('tweet-area');
+
+asses
+tweetDivision.innerText = '';
     const anchor = document.createElement('a');
     const hrefValue =
       'https://x.com/intent/tweet?button_hashtag=' +
